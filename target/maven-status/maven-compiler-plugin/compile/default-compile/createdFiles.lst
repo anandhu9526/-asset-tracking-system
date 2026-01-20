@@ -1,0 +1,10 @@
+com\example\sinro\repository\AssetRepository.class
+com\example\sinro\controller\AssetController.class
+com\example\sinro\service\AssetService.class
+com\example\sinro\model\Asset.class
+com\example\sinro\repository\UserRepository.class
+com\example\sinro\config\DataInitializer.class
+com\example\sinro\controller\AuthController.class
+com\example\sinro\exception\ResourceNotFoundException.class
+com\example\sinro\model\User.class
+com\example\sinro\SinroApplication.class
